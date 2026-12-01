@@ -20,7 +20,20 @@ ALGERIA,TAMANGHASSET,TAMANGHASSET,DZA-TAM-TAM,name similarity,probable,closest n
 ALGERIA,TAMANRASSET,AIN AMGUEL,DZA-TAM-INA,manual,certain,manual decision (ok): spelling of IN AMGUEUL
 ALGERIA,TISSEMSILT,THENIET EL HAD,DZA-TIS-THI,name similarity,probable,closest name TISSEMSILT / THIENET EL HAD (distance 0.17)
 ANGOLA,BENGO,DEMBOS (QUIBAXE),AGO-BEN-QUI,manual,probable,"manual decision (auto): Dembos, seat Quibaxe: to confirm"
-ANGOLA,CUANZA SUL,AMBOIM,AGO-CSL-AMB,name similarity,probable,closest name CUANZA-SUL / AMBOIVA (distance 0.29)
+ANGOLA,KWANZA SUL,AMBOIM,AGO-CSL-GAB,manual,probable,"manual decision (auto): municipality Amboim, seat Gabela: to confirm (the old name-similarity answer AMBOIVA is another municipality)"
+ANGOLA,CUANZA SUL,AMBOIM,AGO-CSL-GAB,manual,probable,"manual decision (auto): municipality Amboim, seat Gabela: to confirm (the old name-similarity answer AMBOIVA is another municipality)"
+ANGOLA,KWANZA SUL,CELA,AGO-CSL-WAK,manual,certain,"manual decision (ok): municipality Cela, seat Waku Kungo (en.wikipedia.org/wiki/Cela,_Angola)"
+ANGOLA,CUANZA SUL,CELA,AGO-CSL-WAK,manual,certain,"manual decision (ok): municipality Cela, seat Waku Kungo (en.wikipedia.org/wiki/Cela,_Angola)"
+ANGOLA,KWANZA SUL,LIBOLO,AGO-CSL-CAL,manual,certain,"manual decision (ok): municipality Libolo, seat Calulo (en.wikipedia.org/wiki/Libolo)"
+ANGOLA,CUANZA SUL,LIBOLO,AGO-CSL-CAL,manual,certain,"manual decision (ok): municipality Libolo, seat Calulo (en.wikipedia.org/wiki/Libolo)"
+ANGOLA,MOXICO,ALTO ZAMBEZE,AGO-MLE-CAZ,manual,certain,"manual decision (ok): municipality Alto Zambeze, Moxico Leste, seat Cazombo (en.wikipedia.org/wiki/Alto_Zambeze); the scope lists it under MOXICO"
+ANGOLA,MOXICO LESTE,ALTO ZAMBEZE,AGO-MLE-CAZ,manual,certain,"manual decision (ok): municipality Alto Zambeze, Moxico Leste, seat Cazombo (en.wikipedia.org/wiki/Alto_Zambeze); the scope lists it under MOXICO"
+ANGOLA,MOXICO,LUCHAZES,AGO-MOX-CAN,manual,probable,manual decision (auto): Luchazes became a suburb of Cangamba in 2024 (en.wikipedia.org/wiki/Luchazes): to confirm
+ANGOLA,MOXICO LESTE,LUCHAZES,AGO-MOX-CAN,manual,probable,manual decision (auto): Luchazes became a suburb of Cangamba in 2024 (en.wikipedia.org/wiki/Luchazes): to confirm
+ANGOLA,CABINDA,CACONGO (EX. LÂNDANA),AGO-CAB-CAC,manual,certain,manual decision (ok): alias of CACONGO
+ANGOLA,UÍGE,BUENGAS (EX. NOVA ESPERANÇA),AGO-UIG-NOV,manual,probable,"manual decision (auto): Buengas, ex Nova Esperança: to confirm"
+ANGOLA,NAMIBE,TÔMBUA (EX. PORTO ALEXANDRE),AGO-NAM-TOM,manual,certain,manual decision (ok): alias of TOMBWA (ex Porto Alexandre)
+ANGOLA,NAMIBE,NAMIBE,AGO-NAM-MOC,manual,probable,manual decision (auto): municipality Namibe is the old Moçâmedes: to confirm
 ANGOLA,HUAMBO,TCHIKALA TCHOLOHANGA,AGO-HUA-CHI,name similarity,probable,closest name HUAMBO / CHICALA CHOLOANGA (distance 0.21)
 ANGOLA,HUAMBO,TCHIKALA-TCHOLOHAN,AGO-HUA-CHI,manual,certain,manual decision (ok): spelling of CHICALA CHOLOANGA
 ANGOLA,HUAMBO,UKUMA,AGO-HUA-UCU,manual,certain,manual decision (ok): spelling of UCUMA

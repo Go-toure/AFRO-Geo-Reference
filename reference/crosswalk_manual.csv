@@ -241,3 +241,17 @@ BURKINA FASO,FADA,FADA,BFA-GOU-FAD,ok,"old FADA shape matches FADA N'GOURMA (95-
 BURKINA FASO,EST,FADA,BFA-GOU-FAD,ok,"old FADA shape matches FADA N'GOURMA (95-98%); AFROGDB holds it twice (GOULMOU and GOURMA), GOULMOU chosen because the data already uses GOULMOU (PAMA)"
 BURKINA FASO,FADA,MANNI,BFA-GNA-MAN,ok,"old MANNI shape is 99% the same as MANI in AFROGDB; AFROGDB holds it twice (GNAGNA and SIRBA), GNAGNA chosen because the data already uses GNAGNA (BOGANDE)"
 BURKINA FASO,EST,MANNI,BFA-GNA-MAN,ok,"old MANNI shape is 99% the same as MANI in AFROGDB; AFROGDB holds it twice (GNAGNA and SIRBA), GNAGNA chosen because the data already uses GNAGNA (BOGANDE)"
+ANGOLA,KWANZA SUL,AMBOIM,AGO-CSL-GAB,auto,"municipality Amboim, seat Gabela: to confirm (the old name-similarity answer AMBOIVA is another municipality)"
+ANGOLA,CUANZA SUL,AMBOIM,AGO-CSL-GAB,auto,"municipality Amboim, seat Gabela: to confirm (the old name-similarity answer AMBOIVA is another municipality)"
+ANGOLA,KWANZA SUL,CELA,AGO-CSL-WAK,ok,"municipality Cela, seat Waku Kungo (en.wikipedia.org/wiki/Cela,_Angola)"
+ANGOLA,CUANZA SUL,CELA,AGO-CSL-WAK,ok,"municipality Cela, seat Waku Kungo (en.wikipedia.org/wiki/Cela,_Angola)"
+ANGOLA,KWANZA SUL,LIBOLO,AGO-CSL-CAL,ok,"municipality Libolo, seat Calulo (en.wikipedia.org/wiki/Libolo)"
+ANGOLA,CUANZA SUL,LIBOLO,AGO-CSL-CAL,ok,"municipality Libolo, seat Calulo (en.wikipedia.org/wiki/Libolo)"
+ANGOLA,MOXICO,ALTO ZAMBEZE,AGO-MLE-CAZ,ok,"municipality Alto Zambeze, Moxico Leste, seat Cazombo (en.wikipedia.org/wiki/Alto_Zambeze); the scope lists it under MOXICO"
+ANGOLA,MOXICO LESTE,ALTO ZAMBEZE,AGO-MLE-CAZ,ok,"municipality Alto Zambeze, Moxico Leste, seat Cazombo (en.wikipedia.org/wiki/Alto_Zambeze); the scope lists it under MOXICO"
+ANGOLA,MOXICO,LUCHAZES,AGO-MOX-CAN,auto,Luchazes became a suburb of Cangamba in 2024 (en.wikipedia.org/wiki/Luchazes): to confirm
+ANGOLA,MOXICO LESTE,LUCHAZES,AGO-MOX-CAN,auto,Luchazes became a suburb of Cangamba in 2024 (en.wikipedia.org/wiki/Luchazes): to confirm
+ANGOLA,CABINDA,CACONGO (EX. LÂNDANA),AGO-CAB-CAC,ok,alias of CACONGO
+ANGOLA,UÍGE,BUENGAS (EX. NOVA ESPERANÇA),AGO-UIG-NOV,auto,"Buengas, ex Nova Esperança: to confirm"
+ANGOLA,NAMIBE,TÔMBUA (EX. PORTO ALEXANDRE),AGO-NAM-TOM,ok,alias of TOMBWA (ex Porto Alexandre)
+ANGOLA,NAMIBE,NAMIBE,AGO-NAM-MOC,auto,municipality Namibe is the old Moçâmedes: to confirm
