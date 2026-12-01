@@ -101,6 +101,8 @@ afrogdb_match <- function(d, ref, suggest = FALSE, relaxed = TRUE, extended = FA
   }
   if (extended && !is.null(ref$xe)) {            # manual decisions, Ethiopia woreda -> zone, relaxed, old shape, name similarity
     ei <- match(paste(d$ck0, d$pk, d$dk), ref$xe$key)
+    ei0 <- match(paste(d$ck0, "", d$dk), ref$xe$key)                 # a decision written without a province applies to the name in any province of the country
+    ei <- ifelse(is.na(ei), ei0, ei)
     for (i in which(!is.na(ei) & d$status %in% c("unmatched", "ambiguous"))) {
       r <- ref$xe[ei[i], ]
       if (r$method == "no shape") { d$status[i] <- "no shape"; next }

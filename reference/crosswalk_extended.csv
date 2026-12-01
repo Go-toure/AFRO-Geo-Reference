@@ -1471,3 +1471,13 @@ ZIMBABWE,CHITUNGWIZA,SEKE NORTH,ZWE-MID-GOK,name similarity,probable,closest nam
 ZIMBABWE,CHITUNGWIZA,SEKE SOUTH,ZWE-MID-GSH,name similarity,probable,closest name MIDLANDS / GOKWE SOUTH (distance 0.30)
 ZIMBABWE,MASHONALAND CENTRAL,CENTENARY,ZWE-MCL-CEN,manual,certain,manual decision (ok): CENTENARY/ MUZARABANI
 ZIMBABWE,MASHONALAND EAST,UMP,ZWE-MET-UZU,manual,certain,manual decision (ok): UZUMBA MARAMBA PFUNGWE
+ETHIOPIA,,METTU TOWN,ETH-ORO-ILU,manual,certain,manual decision (ok): spelling of METU TOWN (Ilu Aba Bora)
+ETHIOPIA,,MODJO TOWN,ETH-ORO-ESA,manual,certain,manual decision (ok): spelling of MOJO TOWN (East Shewa)
+ETHIOPIA,,NEDJOTOWN,ETH-ORO-WWA,manual,certain,manual decision (ok): spelling of NEJO TOWN (West Wellega)
+ETHIOPIA,OROMIA,MOYALE TOWN,ETH-ORO-BOR,manual,certain,"manual decision (ok): MOYALE (OR), Borena zone"
+ETHIOPIA,,SENDAFA BEKE TOWN,ETH-ORO-NOR,manual,certain,manual decision (ok): spelling of SENDAFA TOWN (North Shewa)
+ETHIOPIA,,KOLFE SUBCITY,ETH-ADD-REG,manual,certain,manual decision (ok): spelling of KOLFE KERANIYO SUB CITY (Addis Ababa)
+ETHIOPIA,,IAB,ETH-ORO-ILU,manual,certain,manual decision (ok): abbreviation of ILU ABA BORA
+ETHIOPIA,SOUTH ETHIOPIA,KOORE,ETH-SEA-AMA,manual,probable,manual decision (auto): Koore zone: its capital Kele town is in the AMARO unit of ethiopia_woreda_to_zone.csv: to confirm
+ETHIOPIA,SOUTH ETHIOPIA,GARDULA,ETH-SEA-DER,manual,probable,manual decision (auto): Gardula zone: its capital Gidole town is in the DERASHE unit of ethiopia_woreda_to_zone.csv: to confirm
+ETHIOPIA,SOUTH ETHIOPIA,ARI,ETH-SEA-SOU,manual,probable,manual decision (auto): Ari zone: its capital Jinka town is in the SOUTH OMO AGR unit of ethiopia_woreda_to_zone.csv: to confirm

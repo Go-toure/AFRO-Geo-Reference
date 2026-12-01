@@ -255,3 +255,13 @@ ANGOLA,CABINDA,CACONGO (EX. LÂNDANA),AGO-CAB-CAC,ok,alias of CACONGO
 ANGOLA,UÍGE,BUENGAS (EX. NOVA ESPERANÇA),AGO-UIG-NOV,auto,"Buengas, ex Nova Esperança: to confirm"
 ANGOLA,NAMIBE,TÔMBUA (EX. PORTO ALEXANDRE),AGO-NAM-TOM,ok,alias of TOMBWA (ex Porto Alexandre)
 ANGOLA,NAMIBE,NAMIBE,AGO-NAM-MOC,auto,municipality Namibe is the old Moçâmedes: to confirm
+ETHIOPIA,,METTU TOWN,ETH-ORO-ILU,ok,spelling of METU TOWN (Ilu Aba Bora)
+ETHIOPIA,,MODJO TOWN,ETH-ORO-ESA,ok,spelling of MOJO TOWN (East Shewa)
+ETHIOPIA,,NEDJOTOWN,ETH-ORO-WWA,ok,spelling of NEJO TOWN (West Wellega)
+ETHIOPIA,OROMIA,MOYALE TOWN,ETH-ORO-BOR,ok,"MOYALE (OR), Borena zone"
+ETHIOPIA,,SENDAFA BEKE TOWN,ETH-ORO-NOR,ok,spelling of SENDAFA TOWN (North Shewa)
+ETHIOPIA,,KOLFE SUBCITY,ETH-ADD-REG,ok,spelling of KOLFE KERANIYO SUB CITY (Addis Ababa)
+ETHIOPIA,,IAB,ETH-ORO-ILU,ok,abbreviation of ILU ABA BORA
+ETHIOPIA,SOUTH ETHIOPIA,KOORE,ETH-SEA-AMA,auto,Koore zone: its capital Kele town is in the AMARO unit of ethiopia_woreda_to_zone.csv: to confirm
+ETHIOPIA,SOUTH ETHIOPIA,GARDULA,ETH-SEA-DER,auto,Gardula zone: its capital Gidole town is in the DERASHE unit of ethiopia_woreda_to_zone.csv: to confirm
+ETHIOPIA,SOUTH ETHIOPIA,ARI,ETH-SEA-SOU,auto,Ari zone: its capital Jinka town is in the SOUTH OMO AGR unit of ethiopia_woreda_to_zone.csv: to confirm
